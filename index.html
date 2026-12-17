@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Сколько шагов от ученика до гения — проект ОП.06</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 860px; margin: 0 auto; padding: 32px 20px; color: #1f1f1f; background: #f4f4f4; }
+  h1 { font-size: 34px; line-height: 1.15; margin-bottom: 4px; }
+  h2 { font-size: 22px; margin-top: 32px; border-bottom: 2px solid #9a9a9a; padding-bottom: 4px; }
+  p, li { font-size: 17px; line-height: 1.55; color: #333; }
+  .lead { color: #555; font-style: italic; }
+  .card { background: #ffffff; border: 1px solid #c9c9c9; border-radius: 8px; padding: 16px 20px; margin: 16px 0; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+  .stat { background: #ffffff; border: 1px solid #c9c9c9; border-radius: 8px; padding: 12px 16px; text-align: center; }
+  .stat b { display: block; font-size: 28px; color: #222; }
+  a { color: #2b2b2b; }
+  code { background: #e8e8e8; padding: 1px 5px; border-radius: 4px; }
+  footer { margin-top: 40px; color: #777; font-size: 14px; }
+</style>
+</head>
+<body>
+
+<h1>Сколько шагов от ученика до гения</h1>
+<p class="lead">Практическое занятие по дисциплине ОП.06 «Основы алгоритмизации и программирования». Проект на обобщение знаний: геймифицированная система «Путь к гениальности».</p>
+
+<div class="card">
+  <p>Симуляция обучения студента: от первого уровня и стартовых характеристик до «Индекса гениальности» и сертификата. 45 заданий, пять блоков, все графики — в оттенках серого.</p>
+  <p>
+    <a href="https://colab.research.google.com/drive/19K-eR80kRZip2wCQsv5BkHIe4gIG1SGD">Открыть ноутбук в Google Colab</a>
+    &nbsp;|&nbsp;
+    <a href="https://github.com/Yurd0/student-to-genius-project">Код проекта на GitHub</a>
+  </p>
+</div>
+
+<h2>Прогресс</h2>
+<div class="grid">
+  <div class="stat"><b>45</b>заданий выполнено</div>
+  <div class="stat"><b>5</b>блоков кода</div>
+  <div class="stat"><b>1000</b>симуляций стратегий</div>
+  <div class="stat"><b>1000</b>Индекс гениальности</div>
+</div>
+
+<h2>Что внутри</h2>
+<ul>
+  <li>Блок 1 (задания 1–9): профиль студента, XP, стартовые очки, талант, radar chart, JSON, ачивки, дневник.</li>
+  <li>Блок 2 (задания 10–18): случайные события, специализация, «Угадай число», тест, штрафы, дерево решений, журнал.</li>
+  <li>Блок 3 (задания 19–27): семестр на 100 дней, навыки, менторы, 1000 симуляций, расписание, CSV.</li>
+  <li>Блок 4 (задания 28–36): база знаний из 20 тем, пробелы, сортировки, бинарный поиск, граф, Дейкстра, инвентарь.</li>
+  <li>Блок 5 (задания 37–45): финальный проект, защита, Индекс гениальности, сертификат, дашборд, рефакторинг.</li>
+</ul>
+
+<h2>Как это работает</h2>
+<div class="card">
+  <p>Опыт для нового уровня: <code>XP = 100 * level ** 1.5</code>. Каждый день семестра даёт +3 опыта и случайно меняет характеристику. Стратегии обучения сравниваются 1000 прогонами: случайный навык против weakest-link.</p>
+  <p>Кратчайший путь до цели «Стать Гением» ищется алгоритмом Дейкстры по графу зависимостей навыков.</p>
+</div>
+
+<h2>Сертификат</h2>
+<p>После защиты проекта студенту выдаётся сертификат с Индексом гениальности. Файл: <code>data/certificate.png</code> в ноутбуке Colab.</p>
+
+<footer>
+  Проект «Сколько шагов от ученика до гения» · ОП.06 · GitHub: Yurd0 · 17.12.2026
+</footer>
+
+</body>
+</html>
